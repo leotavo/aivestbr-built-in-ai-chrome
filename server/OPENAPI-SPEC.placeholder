@@ -1,0 +1,11 @@
+# OpenAPI Spec (placeholder — textual, non‑executable)
+
+- openapi: 3.0.0 (to be generated when code exists)
+- info: title AIvestBR API; version 0.1.0
+- servers: [https://<demo-host>]
+- paths:
+  - /ohlcv: GET (query: ticker, range, interval, adjust)
+  - /ta/snapshot: GET
+  - /backtest/basic: POST
+  - /metrics: GET
+  - /rationale_audit: POST
