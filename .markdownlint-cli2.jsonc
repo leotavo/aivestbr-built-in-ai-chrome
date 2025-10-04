@@ -1,0 +1,20 @@
+{
+  "$schema": "https://raw.githubusercontent.com/DavidAnson/markdownlint-cli2/main/schema/markdownlint-cli2-config-schema.json",
+  "config": {
+    "MD013": false,
+    "MD022": false,
+    "MD032": false,
+    "MD033": false,
+    "MD036": false,
+    "MD040": false,
+    "MD041": false,
+    "MD031": false,
+    "MD009": false
+  },
+  "globs": [
+    "**/*.md"
+  ],
+  "ignores": [
+    ".github/ISSUE_TEMPLATE/**"
+  ]
+}

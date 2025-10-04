@@ -1,0 +1,12 @@
+<type>(<scope>): short imperative summary
+
+Refs: BL-XXX (optional issue link)
+
+Motivation:
+- why change is needed
+
+Changes:
+- bullets describing key modifications
+
+Testing:
+- commands or notes (e.g., `npm test`, manual validation)
