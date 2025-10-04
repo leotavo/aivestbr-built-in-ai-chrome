@@ -1,0 +1,6 @@
+# Development and testing dependencies for the optional FastAPI backend
+pytest>=8.3.0
+pytest-asyncio>=0.23.8
+ruff>=0.6.7
+mypy>=1.11.2
+black>=24.8.0
