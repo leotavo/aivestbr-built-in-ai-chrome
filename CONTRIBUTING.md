@@ -7,6 +7,7 @@ Please use issues/PRs to improve clarity, testability and Devpost compliance.
 - Open an issue with clear title and context.
 - For PRs, update the relevant docs and check the submission checklist.
 - Keep the scope focused: no source code in this phase.
+- Validate CI workflows locally by running `act pull_request` and `act push` whenever `.github/workflows/` changes.
 
 ## Style
 - English first (Devpost requirement). PT‑BR section is optional.

@@ -75,14 +75,14 @@
 - Follow Conventional Commits per `CONTRIBUTING.md` (type + optional scope, issue ID prefix).
 - For solo work, group logical chunks (doc update, workflow draft, bug fix) into commits and push only after local review/tests; open a PR when a backlog item reaches a reviewable state.
 - Run `scripts/commit_reminder.sh [minutes]` manually or via scheduler to prompt commits when local changes stay uncommitted for too long.
-- Antes de commitar alterações em documentação, execute `npx -y markdownlint-cli2` (usa `.markdownlint-cli2.jsonc`) para alinhar com o job de CI.
+- Before committing documentation changes, run `npx -y markdownlint-cli2` (uses `.markdownlint-cli2.jsonc`) so results match the CI job.
 
 ### Workflow Alerts (Solo)
-- **Before começar**: escolha um item do backlog, crie branch `tipo/BL-XYZ-descricao` e registre o plano na issue correspondente.
-- **Durante a implementação**: ao concluir um bloco lógico (ex.: documento atualizado, script pronto), rode linters/testes e use o reminder para decidir se já é hora de commitar seguindo Conventional Commits.
-- **Após commits necessários**: `git push` a branch para GitHub assim que tiver progresso revisável ou deseja backup remoto.
-- **Preparar PR**: quando o item atender aos critérios de aceitação/documentação, abra PR apontando para `main`, preencha checklist e cite a issue.
-- **Merge**: só após review (nem que seja auto-review documentada) e confirmação de CI verde.
+- **Before starting**: pick a backlog item, create a branch `type/BL-XYZ-description`, and capture the agreed plan in the linked issue.
+- **During implementation**: when a logical chunk ships (e.g., doc updated, script ready), run linters/tests and use the reminder script to decide whether it's time to commit using Conventional Commits.
+- **After the necessary commits**: push the branch to GitHub once there is reviewable progress or you need remote backup.
+- **Prepare PR**: when acceptance/documentation criteria are satisfied, open a PR targeting `main`, complete the checklist, and reference the issue.
+- **Merge**: only after review (self-review documented if solo) and green CI.
 
 ## Open Questions
 - Track active discussions in `docs/BACKLOG.md` (items `BL-002` to `BL-004`).
